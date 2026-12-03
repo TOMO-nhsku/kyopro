@@ -7,7 +7,7 @@ def sieve_of_eratosthenes(n):
     prime[1] = False
 
     sqrt_n = math.ceil(math.sqrt(n))
-    for i in range(2, sqrt_n):
+    for i in range(2, sqrt_n+1):
         if prime[i]:
             for j in range(2*i, n+1, i):
                 prime[j] = False
@@ -19,9 +19,9 @@ def segment_sieve(a, b):
     prime_small = [True for i in range(sqrt_b)]
     prime = [True for i in range(b-a+1)]
 
-    for i in range(2, sqrt_b):
+    for i in range(2, sqrt_b+1):
         if prime_small[i]:
-            for j in range(2*i, sqrt_b, i):
+            for j in range(2*i, sqrt_b+1, i):
                 prime_small[j] = False
             for j in range((a+i-1)//i*i, b+1, i):
                 print('j: ', j)

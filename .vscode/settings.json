@@ -1,0 +1,38 @@
+{
+  // .md をクリックしたらプレビューで開く（編集したいときは右上の「ソースを開く」アイコン or Cmd+Shift+V で切替）
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.preview.editor"
+  },
+
+  // プレビュー
+  "markdown.math.enabled": true,                 // $...$ / $$...$$ を KaTeX で表示
+  "markdown.preview.breaks": false,
+  "markdown.preview.scrollEditorWithPreview": true,
+  "markdown.preview.scrollPreviewWithEditor": true,
+  "markdown.preview.markEditorSelection": true,
+  "markdown.preview.doubleClickToSwitchToEditor": true,
+  "markdown.preview.openMarkdownLinks": "inPreview",
+  "markdown.preview.fontSize": 14,
+  "markdown.preview.lineHeight": 1.6,
+
+  // リンク・見出し
+  "markdown.validate.enabled": true,             // 壊れたリンクや見出しアンカーを警告
+  "markdown.updateLinksOnFileMove.enabled": "prompt",
+  "markdown.extension.toc.levels": "2..3",
+  "markdown.extension.preview.autoShowPreviewToSide": false,
+
+  // ソース表示時
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    },
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "editor.unicodeHighlight.invisibleCharacters": false
+  },
+
+  // サイドバーのアウトラインで見出しジャンプ
+  "outline.showStrings": false
+}

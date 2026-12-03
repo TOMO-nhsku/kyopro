@@ -263,3 +263,9 @@ cmb(n, k, MOD, fac, ifac)                  # nCk mod MOD
 - 「`lib/segtree.py` の max_right を実装したのでテストして」
 - 「`algo/312-...py` が TLE する。原因を指摘して（直さないで）」
 - 「lib/fenwick.py のテストを書いて」
+
+---
+
+## ライセンス
+
+[CC0 1.0](LICENSE)（パブリックドメイン）。`lib/` のコードは表記なしで自由にコピー・改変・提出に使ってよい。

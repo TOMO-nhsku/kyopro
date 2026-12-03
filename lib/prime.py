@@ -5,6 +5,8 @@ def prime(number):
         return False
     if number==1:
         return False
+    if number==2:
+        return True
     div=3
     while div*div<=number:
         if number%div==0:
