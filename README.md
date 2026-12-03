@@ -49,7 +49,7 @@ cp template.py "algo/312-Range Sum Query.py"
 ```python
 import sys
 input = sys.stdin.readline
-# library: https://github.com/<user>/kyopro/tree/main/lib
+# library: https://github.com/TOMO-nhsku/kyopro/tree/main/lib
 ```
 
 > `sys.stdin.readline` は末尾の改行 `\n` が残る。数値は `int()` が無視してくれるが、
